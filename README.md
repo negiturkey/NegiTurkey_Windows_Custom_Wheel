@@ -19,7 +19,7 @@ The purpose is mainly for my own build practice and to verify the operation when
 **Environment:**
 - OS: Windows 11 Pro 64bit
 - CUDA: 13.1
-- PyTorch: 2.9.1/2.10.0 RC1
+- PyTorch: 2.9.1
 - Python: 3.13
 
 **Included Libraries:**
@@ -46,11 +46,12 @@ The purpose is mainly for my own build practice and to verify the operation when
 **ビルド環境:**
 - OS: Windows 11 Pro 64bit
 - CUDA: 13.1
-- PyTorch: 2.9.1/2.10.0 RC1
+- PyTorch: 2.9.1
 - Python: 3.13
 
 **収録ライブラリ:**
 - FlashAttention2 v2.8.3
 - sageattention v2.2.0.post4
 - xformers v0.0.34
+
 - Triton v3.6.0
