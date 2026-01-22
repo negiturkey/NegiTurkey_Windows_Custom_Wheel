@@ -28,6 +28,14 @@ The purpose is mainly for my own build practice and to verify the operation when
 - xformers v0.0.34
 - Triton v3.6.0
 
+**AMD Build Test:**
+- OS: Windows 11 Pro 64bit
+- ROCm: 7.1.1
+- PyTorch: torch-2.9.0+rocmsdk20251116
+- Python: 3.12
+- sageattention 2.2.0+rocm711
+- bitsandbytes 0.49.2.dev0+rocm711
+ 
 ---
 
 ## 🇯🇵 日本語案内
@@ -53,6 +61,13 @@ The purpose is mainly for my own build practice and to verify the operation when
 - FlashAttention2 v2.8.3
 - sageattention v2.2.0.post4
 - xformers v0.0.34
-
 - Triton v3.6.0
+
+**AMDビルドテスト:**
+- OS: Windows 11 Pro 64bit
+- ROCm: 7.1.1
+- PyTorch: torch-2.9.0+rocmsdk20251116
+- Python: 3.12
+- sageattention 2.2.0+rocm711
+- bitsandbytes 0.49.2.dev0+rocm711
 
