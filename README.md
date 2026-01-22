@@ -33,6 +33,7 @@ The purpose is mainly for my own build practice and to verify the operation when
 - ROCm: 7.1.1
 - PyTorch: torch-2.9.0+rocmsdk20251116
 - Python: 3.12
+- GFX 1200/1201
 - sageattention 2.2.0+rocm711
 - bitsandbytes 0.49.2.dev0+rocm711
  
@@ -68,6 +69,8 @@ The purpose is mainly for my own build practice and to verify the operation when
 - ROCm: 7.1.1
 - PyTorch: torch-2.9.0+rocmsdk20251116
 - Python: 3.12
+- GFX 1200/1201
 - sageattention 2.2.0+rocm711
 - bitsandbytes 0.49.2.dev0+rocm711
+
 
