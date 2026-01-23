@@ -34,9 +34,9 @@ The purpose is mainly for my own build practice and to verify the operation when
 - PyTorch: torch-2.9.0+rocmsdk20251116
 - Python: 3.12
 - GFX 1200/1201
-- sageattention 2.2.0+rocm711
+- sageattention 2.2.0+rocm711(Triton Backend)
 - bitsandbytes 0.49.2.dev0+rocm711
- 
+- flashattention 2.2.0+rocm711(Triton Backend)
 ---
 
 ## 🇯🇵 日本語案内
@@ -70,7 +70,9 @@ The purpose is mainly for my own build practice and to verify the operation when
 - PyTorch: torch-2.9.0+rocmsdk20251116
 - Python: 3.12
 - GFX 1200/1201
-- sageattention 2.2.0+rocm711
+- sageattention 2.2.0+rocm711(Triton Backend)
 - bitsandbytes 0.49.2.dev0+rocm711
+- flashattention 2.2.0+rocm711(Triton Backend)
+
 
 
